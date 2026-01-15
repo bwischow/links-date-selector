@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf Matchmaking - Select Your Availability</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⛳ Golf Matchmaking</h1>
+            <p>Select the dates and times you'd like to play golf</p>
+        </header>
+
+        <form id="golfForm">
+            <!-- User Information -->
+            <section class="user-info">
+                <h2>Your Information</h2>
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone (optional)</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="location">Location/City *</label>
+                    <input type="text" id="location" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="skillLevel">Skill Level</label>
+                    <select id="skillLevel" name="skillLevel">
+                        <option value="">Select...</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Date Selection -->
+            <section class="date-selection">
+                <h2>Select Your Available Dates</h2>
+                <p class="helper-text">Choose one or more dates and preferred times</p>
+
+                <div id="datesList" class="dates-list">
+                    <!-- Date entries will be added here -->
+                </div>
+
+                <button type="button" id="addDateBtn" class="btn btn-secondary">+ Add Date</button>
+            </section>
+
+            <!-- Submit -->
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit Availability</button>
+            </div>
+        </form>
+
+        <div id="successMessage" class="success-message hidden">
+            <h3>✓ Success!</h3>
+            <p>Your golf availability has been submitted. We'll match you with other players in your area!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
